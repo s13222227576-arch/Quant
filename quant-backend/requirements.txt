@@ -1,0 +1,16 @@
+# FastAPI 框架
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+
+# 数据库
+sqlalchemy>=2.0.0
+
+# 数据处理
+pandas>=2.0.0
+pandas-ta>=0.3.14b0
+
+# 数据源（本地量化库，无需浏览器爬虫）
+baostock>=0.8.8
+
+# 配置
+python-dotenv>=1.0.0

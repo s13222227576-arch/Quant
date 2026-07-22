@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "lucide-react": "^1.25.0",
+    "swr": "^2.4.2"
+  }
+}
